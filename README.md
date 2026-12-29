@@ -1,2 +1,2 @@
-## git-practice
-#Practicing Git and GitHub
+# git-practice
+Practicing Git and GitHub
